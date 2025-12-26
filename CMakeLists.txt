@@ -2,8 +2,8 @@
 # Use of this source code is governed by a BSD-style
 # license that can be found in the LICENSE file.
 
-# Old enough to support Ubuntu Precise.
-cmake_minimum_required(VERSION 2.8.7)
+# CMake 4 requires at least 3.5
+cmake_minimum_required(VERSION 3.5)
 
 if (WIN32)
   if (NOT EXISTS "compact_enc_det/compact_enc_det.h")
